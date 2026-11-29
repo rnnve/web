@@ -206,16 +206,8 @@ export default function BirthdayCountdown({
           <CardContent className="flex flex-1 items-center justify-center gap-1 px-3 py-6 sm:gap-2 sm:px-6 sm:py-8">
             {units.map((unit, index) => (
               <Fragment key={unit}>
-                {index > 0 && (
-                  <span
-                    className="text-xl text-muted-foreground sm:text-3xl"
-                    aria-hidden="true"
-                  >
-                    :
-                  </span>
-                )}
                 <div className="flex min-w-0 flex-col items-center gap-2 text-center">
-                  <div className="text-xl font-semibold tracking-tight sm:text-3xl">
+                  <div className="flex min-w-0 items-center gap-1 text-xl font-semibold tracking-tight sm:text-3xl">
                     {countdown ? (
                       <Counter
                         value={countdown[unit]}
@@ -235,6 +227,14 @@ export default function BirthdayCountdown({
                         aria-label="Loading"
                       >
                         --
+                      </span>
+                    )}
+                    {index < units.length - 1 && (
+                      <span
+                        className="text-muted-foreground [line-height:1]"
+                        aria-hidden="true"
+                      >
+                        :
                       </span>
                     )}
                   </div>

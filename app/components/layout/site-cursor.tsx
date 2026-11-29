@@ -8,7 +8,12 @@ const TARGETS =
 
 export default function SiteCursor() {
   const pathname = usePathname();
-  if (pathname === "/docs" || pathname.startsWith("/docs/")) return null;
+  if (
+    pathname === "/birthday" ||
+    pathname === "/docs" ||
+    pathname.startsWith("/docs/")
+  )
+    return null;
 
   return (
     <TargetCursor
