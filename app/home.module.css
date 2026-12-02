@@ -193,6 +193,27 @@
   }
 }
 
+@media (min-width: 768px) {
+  .hero {
+    margin-inline: auto;
+  }
+  .content {
+    align-items: center;
+  }
+  .overview {
+    justify-items: center;
+  }
+  .about {
+    justify-items: center;
+  }
+  .status {
+    justify-content: center;
+  }
+  .nowPlaying {
+    justify-content: center;
+  }
+}
+
 :global(html:has(.home-page)),
 :global(body:has(.home-page)) {
   height: 100dvh;

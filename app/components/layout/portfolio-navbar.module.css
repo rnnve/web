@@ -77,6 +77,19 @@
   width: 16px;
   height: 16px;
 }
+
+.label {
+  display: none;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.navItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
 .activeHighlight {
   position: absolute;
   inset: 0;
@@ -225,6 +238,29 @@
     );
   }
 }
+@media (min-width: 768px) {
+  .position {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    justify-content: center;
+  }
+  .rail .navItem {
+    flex: 0 0 auto;
+    width: auto;
+    height: auto;
+    min-width: 0;
+    padding: 6px 12px;
+    border-radius: 10px;
+  }
+  .rail .navItem .icon {
+    display: none;
+  }
+  .rail .navItem .label {
+    display: block;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .item {
     transition: none;

@@ -93,7 +93,7 @@ export default function PortfolioNavbar() {
                         transition={transition}
                         href={href}
                         prefetch
-                        className={styles.item}
+                        className={`${styles.item} ${styles.navItem}`}
                         aria-label={name}
                         aria-current={pathname === href ? "page" : undefined}
                         onClick={() => setLanguageVisible(false)}
@@ -114,6 +114,7 @@ export default function PortfolioNavbar() {
                         >
                           <Icon size={16} stroke={1.8} aria-hidden="true" />
                         </motion.span>
+                        <span className={styles.label}>{name}</span>
                       </AnimatedLink>
                     </Button>
                   </TooltipTrigger>
@@ -137,7 +138,7 @@ export default function PortfolioNavbar() {
                   <Button
                     variant="ghost"
                     size="icon"
-                    className={styles.item}
+                    className={`${styles.item} ${styles.navItem}`}
                     asChild
                   >
                     <a
@@ -150,6 +151,9 @@ export default function PortfolioNavbar() {
                       )}
                     >
                       <IconLink size={16} stroke={1.8} aria-hidden="true" />
+                      <span className={styles.label}>
+                        {t("Socials", "โซเชียล")}
+                      </span>
                     </a>
                   </Button>
                 </TooltipTrigger>
@@ -168,7 +172,7 @@ export default function PortfolioNavbar() {
                     ref={languageButton}
                     variant="ghost"
                     size="icon"
-                    className={styles.item}
+                    className={`${styles.item} ${styles.navItem}`}
                     aria-label={
                       languageVisible
                         ? t("Hide language switcher", "ซ่อนตัวเลือกภาษา")
@@ -179,6 +183,9 @@ export default function PortfolioNavbar() {
                     onClick={() => setLanguageVisible((value) => !value)}
                   >
                     <IconLanguage size={16} stroke={1.8} aria-hidden="true" />
+                    <span className={styles.label}>
+                      {t("Language", "ภาษา")}
+                    </span>
                   </Button>
                 </TooltipTrigger>
                 <TooltipContent
@@ -197,7 +204,7 @@ export default function PortfolioNavbar() {
                       layout
                       transition={transition}
                       href="/docs"
-                      className={styles.item}
+                      className={`${styles.item} ${styles.navItem}`}
                       aria-label={t("Docs", "เอกสาร")}
                       onClick={() => {
                         rememberDocsReturn(
@@ -213,6 +220,9 @@ export default function PortfolioNavbar() {
                       >
                         <IconBook size={16} stroke={1.8} aria-hidden="true" />
                       </motion.span>
+                      <span className={styles.label}>
+                        {t("Docs", "เอกสาร")}
+                      </span>
                     </AnimatedLink>
                   </Button>
                 </TooltipTrigger>
