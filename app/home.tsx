@@ -41,7 +41,7 @@ export default function Home({
       <section id="top" className={styles.hero}>
         <div className={styles.content}>
           <header className={styles.identity}>
-            <h1>Rynnie{language === "en" ? "." : ""}</h1>
+            <h1>Hey, I&apos;m Yuki.</h1>
           </header>
           <div className={styles.overview}>
             <div className={styles.about}>

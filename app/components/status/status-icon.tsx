@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { DiscordLogo } from "@/components/logos/discord";
 import { GithubLogo } from "@/components/logos/github";
+import { SpotifyLogo } from "@/components/logos/spotify";
 
 type StatusIconName =
   | "arrow"
@@ -9,7 +10,8 @@ type StatusIconName =
   | "headphones"
   | "home"
   | "pin"
-  | "refresh";
+  | "refresh"
+  | "spotify";
 
 export function StatusIcon({
   name,
@@ -18,8 +20,13 @@ export function StatusIcon({
   name: StatusIconName;
   size?: number;
 }) {
-  if (name === "discord" || name === "github") {
-    const Logo = name === "discord" ? DiscordLogo : GithubLogo;
+  if (name === "discord" || name === "github" || name === "spotify") {
+    const Logo =
+      name === "discord"
+        ? DiscordLogo
+        : name === "github"
+          ? GithubLogo
+          : SpotifyLogo;
     return (
       <Logo
         width={size}
@@ -32,7 +39,7 @@ export function StatusIcon({
     );
   }
   const paths: Record<
-    Exclude<StatusIconName, "discord" | "github">,
+    Exclude<StatusIconName, "discord" | "github" | "spotify">,
     ReactNode
   > = {
     arrow: (

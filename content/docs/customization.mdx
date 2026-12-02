@@ -21,7 +21,7 @@ Navigation and status widgets use monochrome marks. The technology stack uses co
 
 ## Projects and live data
 
-Featured repositories are selected in `app/config/portfolio.ts`. Server routes under `app/api` fetch the Discord profile, GitHub repositories, and contribution data.
+Featured repositories are selected in `app/config/portfolio.ts`. Server routes under `app/api` fetch the Discord profile, GitHub repositories, and contribution data, while the homepage subscribes to live Spotify playback for the now-playing card. Synced lyrics come from Spicy Lyrics, lrc.red, or LRCLIB through the lyrics API; unconfigured providers are skipped.
 
 Use your own service endpoints and webhook configuration when adapting the site for another profile. Review the README for configuration details.
 
