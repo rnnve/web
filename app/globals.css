@@ -78,7 +78,7 @@
     inset 0 1px 0 rgb(255 255 255 / 5%), 0 12px 36px rgb(0 0 0 / 16%);
   --max-width: 1240px;
   --ease: ease-out;
-  --background: oklch(0.145 0 0);
+  --background: #000000;
   --foreground: oklch(0.985 0 0);
   --card: oklch(0.205 0 0);
   --card-foreground: oklch(0.985 0 0);

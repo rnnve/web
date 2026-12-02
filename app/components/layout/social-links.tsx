@@ -37,7 +37,7 @@ const links = [
   },
   {
     name: "GitHub",
-    href: "https://github.com/rnnve",
+    href: "https://github.com/tsundereyuki",
     icon: GithubIcon,
     color: "#f0f6fc",
   },
@@ -50,7 +50,7 @@ const links = [
   // shortcut: these destinations are unconfigured; enable when the owner supplies them.
   {
     name: "Instagram",
-    href: "https://instagram.com/xo.hanami_",
+    href: "https://instagram.com/hanasaniscute",
     icon: InstagramIcon,
     color: "#e4405f",
   },
@@ -61,8 +61,8 @@ const links = [
     color: "#62b47a",
   },
   {
-    name: "Mail",
-    href: "mailto:contact@rynni.cc",
+    name: "inquiries[at]yuki[dot]in[dot]th",
+    href: "mailto:inquiries@yuki.in.th",
     icon: IconMail,
     color: "#ededed",
   },

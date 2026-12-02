@@ -2,7 +2,6 @@
 
 import type { ReactNode } from "react";
 import PageTransition from "../../page-transition";
-import SiteBackground from "./site-background";
 import PortfolioNavbar from "./portfolio-navbar";
 import PortfolioPreloads from "./portfolio-preloads";
 import SiteSettingsProvider from "../settings/site-settings-provider";
@@ -16,10 +15,7 @@ export default function PortfolioShell({ children }: { children: ReactNode }) {
       <ExternalLinkConfirmation />
       <PortfolioPreloads />
       <div className={styles.content}>
-        <PageTransition
-          effects={<SiteBackground />}
-          persistent={<PortfolioNavbar />}
-        >
+        <PageTransition persistent={<PortfolioNavbar />}>
           {children}
         </PageTransition>
       </div>
