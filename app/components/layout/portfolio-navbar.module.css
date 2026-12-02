@@ -240,10 +240,12 @@
 }
 @media (min-width: 768px) {
   .position {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
     justify-content: center;
+  }
+  .utilities {
+    position: absolute;
+    top: 0;
+    right: 0;
   }
   .rail .navItem {
     flex: 0 0 auto;
