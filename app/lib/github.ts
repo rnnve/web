@@ -18,7 +18,7 @@ export function normalizeRepos(value: unknown): Repo[] {
       name: readString(repo, "name") || "Untitled repository",
       description:
         readString(repo, "description") || "A project from my GitHub profile.",
-      url: readString(repo, "html_url") || "https://github.com/rnnve",
+      url: readString(repo, "html_url") || "https://github.com/tsundereyuki",
       language: readString(repo, "language"),
       stars:
         typeof repo.stargazers_count === "number" ? repo.stargazers_count : 0,

@@ -142,21 +142,6 @@
   min-width: 0;
 }
 
-.nowPlaying {
-  display: flex;
-  flex: 1 1 0;
-  align-items: center;
-  justify-content: flex-end;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.nowPlaying > section {
-  width: min(360px, 100%);
-  height: 100%;
-  margin: 0;
-}
-
 @media (max-width: 767px) {
   .hero {
     padding-inline: 16px;
@@ -183,13 +168,6 @@
   }
   .status {
     justify-content: flex-start;
-  }
-  .nowPlaying {
-    justify-content: flex-start;
-    flex-basis: auto;
-  }
-  .nowPlaying > section {
-    width: min(100%, 360px);
   }
 }
 

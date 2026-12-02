@@ -52,14 +52,6 @@ export const PUBLIC_PAGES: readonly PublicPageRoute[] = [
     }),
   },
   {
-    pattern: "/listen",
-    sitemap: { changeFrequency: "daily", priority: 0.5 },
-    load: () => ({
-      title: "Listening · Rynnie",
-      description: "A little look at what Rynnie has been listening to.",
-    }),
-  },
-  {
     pattern: "/ask",
     sitemap: { changeFrequency: "monthly", priority: 0.5 },
     load: () => ({

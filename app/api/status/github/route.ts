@@ -1,7 +1,7 @@
 import { NO_STORE_HEADERS, statusCacheHeaders } from "@/app/lib/status-handler";
 
 const GITHUB_REPOS_URL =
-  "https://api.github.com/users/rnnve/repos?sort=updated&direction=desc&per_page=100";
+  "https://api.github.com/users/tsundereyuki/repos?sort=updated&direction=desc&per_page=100";
 const GITHUB_TIMEOUT_MS = 5_000;
 const REPOSITORY_CACHE_SECONDS = 900;
 const CONTRIBUTION_CACHE_SECONDS = 300;
@@ -34,7 +34,7 @@ export async function GET() {
   const [repos, contributions] = await Promise.allSettled([
     fetchGitHub(GITHUB_REPOS_URL, REPOSITORY_CACHE_SECONDS),
     fetchGitHub(
-      `https://github-contributions-api.jogruber.de/v4/rnnve?y=${year}`,
+      `https://github-contributions-api.jogruber.de/v4/tsundereyuki?y=${year}`,
       CONTRIBUTION_CACHE_SECONDS,
       false,
     ).then((value) => {

@@ -52,11 +52,6 @@ const nextConfig: NextConfig = {
       })),
       { source: "/dev", destination: "/developing", permanent: true },
       { source: "/nt", destination: "/newtab", permanent: true },
-      ...["listening", "songs", "music"].map((alias) => ({
-        source: `/${alias}`,
-        destination: "/listen",
-        permanent: true,
-      })),
     ];
   },
   experimental: {

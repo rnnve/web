@@ -18,7 +18,6 @@ test("header preserves portfolio routes without language hashes and the active p
   for (const path of [
     "/",
     "/developing",
-    "/listen",
     "/birthday",
     "/ask",
     "/docs",
@@ -58,7 +57,7 @@ test("header preserves portfolio routes without language hashes and the active p
     "Last.fm",
     "Instagram",
     "NameMC",
-    "Mail",
+    "inquiries[at]yuki[dot]in[dot]th",
   ]) {
     assert.ok(socials.querySelector(`[aria-label^="${name} "]`));
   }
@@ -67,7 +66,7 @@ test("header preserves portfolio routes without language hashes and the active p
       'button[aria-controls="site-language-controls"][aria-expanded="false"]',
     ),
   );
-  assert.ok(html.includes('href="https://github.com/rnnve"'));
+  assert.ok(html.includes('href="https://github.com/tsundereyuki"'));
   assert.ok(html.includes('href="https://haunt.gg/rnn"'));
 });
 

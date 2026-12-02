@@ -5,7 +5,6 @@ import { LayoutGroup, motion, useReducedMotion } from "motion/react";
 import {
   IconHomeFilled,
   IconCake,
-  IconMusic,
   IconMailFilled,
   IconLanguage,
   IconLink,
@@ -65,7 +64,6 @@ export default function PortfolioNavbar() {
   const navItems = [
     { name: t("Home", "หน้าแรก"), href: "/", icon: IconHomeFilled },
     { name: t("Developing", "งานพัฒนา"), href: "/developing", icon: IconCode },
-    { name: t("Listening", "เพลงที่ฟัง"), href: "/listen", icon: IconMusic },
     { name: t("Birthday", "วันเกิด"), href: "/birthday", icon: IconCake },
     { name: t("Ask", "ถามเรา"), href: "/ask", icon: IconMailFilled },
   ];

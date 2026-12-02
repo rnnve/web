@@ -1,26 +1,25 @@
 # Rynnie
 
-Personal site: portfolio, live listening, synced lyrics, docs, and a browser start page. Built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4.
+Personal site: portfolio, live Discord profile, docs, and a browser start page. Built with Next.js 16, React 19, TypeScript, and Tailwind CSS 4.
 
 [Website](https://yuki.in.th) · [New Tab](https://yuki.in.th/newtab) · [Previous versions](https://git.yuki.in.th/rinne/site-archived)
 
 ## Pages
 
-| Route       | What it does                                                                                            |
-| ----------- | ------------------------------------------------------------------------------------------------------- |
-| `/`         | Intro, live Spotify and Discord status, GitHub contributions, selected repos, and the technology stack. |
-| `/listen`   | Last.fm history and track/artist rankings.                                                              |
-| `/birthday` | Bangkok-time countdown and anonymous wishes during the birthday window.                                 |
-| `/ask`      | Anonymous questions sent to Discord.                                                                    |
-| `/docs`     | Fumadocs guides with search and MDX.                                                                    |
-| `/newtab`   | Clock, search, shortcuts, and an interactive ShapeGrid background.                                      |
-| `/redirect` | Named destinations, or any HTTP(S) URL via `?url=`.                                                     |
+| Route       | What it does                                                                                   |
+| ----------- | ---------------------------------------------------------------------------------------------- |
+| `/`         | Intro, live Discord status, GitHub contributions, selected repos, and the technology stack.    |
+| `/birthday` | Bangkok-time countdown and anonymous wishes during the birthday window.                        |
+| `/ask`      | Anonymous questions sent to Discord.                                                           |
+| `/docs`     | Fumadocs guides with search and MDX.                                                           |
+| `/newtab`   | Clock, search, shortcuts, and an interactive ShapeGrid background.                             |
+| `/redirect` | Named destinations, or any HTTP(S) URL via `?url=`.                                            |
 
-`/nt` redirects to `/newtab`. `/listening`, `/songs`, and `/music` redirect to `/listen`. `/r/:path*` rewrites to `/redirect/:path*`. `/sitemap` and `/sm.xml` redirect to `/sitemap.xml`.
+`/dev` redirects to `/developing` and `/nt` redirects to `/newtab`. `/r/:path*` rewrites to `/redirect/:path*`. `/sitemap` and `/sm.xml` redirect to `/sitemap.xml`.
 
 English is the default. Add `#th` or `#en` (`#lang=th` and `#lang=en` also work) to pick a language. Navbar links keep that choice. There is no language button.
 
-The playing song’s cover sets the accent on portfolio pages. Missing, unreadable, or near-black artwork restores the default white accent. Navigation is an icon rail on the left on desktop and a bottom dock on mobile.
+The site uses a pure black background with a default white accent. Navigation is an icon rail on the left on desktop and a bottom dock on mobile.
 
 ## Development
 
@@ -58,16 +57,12 @@ Set these optional variables in `.env.local` or on the host. Restart after chang
 | Variable                       | Purpose                                        |
 | ------------------------------ | ---------------------------------------------- |
 | `GITHUB_TOKEN`                 | Read-only token for higher GitHub API limits.  |
-| `SPICYLYRICS_API_KEY`          | Spicy Lyrics key, used only by the lyrics API. |
-| `LRC_RED_CONTACT_EMAIL`        | Contact email required by lrc.red.             |
 | `ASK_DISCORD_WEBHOOK_URL`      | Webhook for anonymous questions.               |
 | `BIRTHDAY_DISCORD_WEBHOOK_URL` | Webhook for birthday wishes.                   |
 
 Set your own webhooks when deploying a copy. Built-in webhook defaults are Base64-encoded, not encrypted.
 
-The browser subscribes to `wss://api.rynni.cc/ws/spotify` and `wss://api.rynni.cc/ws/discord` from `app/lib/status-stream.ts`. Last.fm and GitHub use the handlers in `app/api/`.
-
-Lyrics are looked up in this order: [Spicy Lyrics](https://developers.spicylyrics.org/docs) when a key and Spotify track ID exist, then [lrc.red](https://lrc.red/api) when the contact email is set, then [LRCLIB](https://lrclib.net/docs.txt). Unconfigured providers are skipped. Credentials stay on the server.
+The Discord profile is fetched server-side from `api.rynni.cc` and revalidated daily in `app/lib/discord-profile.ts`. GitHub data uses the handler in `app/api/status/github/`.
 
 ## New tab
 

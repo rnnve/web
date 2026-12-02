@@ -214,12 +214,6 @@
   }
 }
 
-@keyframes listen-skeleton-shimmer {
-  to {
-    background-position: -240% 0;
-  }
-}
-
 @keyframes site-waves-drift {
   from {
     transform: translate3d(-1%, -1%, 0) scale(1.02);

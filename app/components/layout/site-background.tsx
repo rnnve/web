@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import ShapeGrid from "../effects/ShapeGrid";
-import { DEFAULT_SITE_ACCENT } from "@/app/lib/cover-accent";
+import { DEFAULT_SITE_ACCENT } from "@/app/lib/site-accent";
 
 export default function SiteBackground() {
   const [accent, setAccent] = useState(DEFAULT_SITE_ACCENT);

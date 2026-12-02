@@ -1,7 +1,7 @@
 import { isRecord, readString } from "./json";
 import type { DiscordProfile } from "./status-types";
 
-export const DISCORD_PROFILE_URL = "https://api.rynni.cc/v2/discord/user/1";
+export const DISCORD_PROFILE_URL = "https://api.yuki.in.th/v2/discord/user/1";
 export const DISCORD_PROFILE_TTL_MS = 24 * 60 * 60 * 1000;
 
 export function isDiscordProfileFresh(savedAt: number, now = Date.now()) {

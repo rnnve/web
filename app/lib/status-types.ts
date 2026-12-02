@@ -25,19 +25,6 @@ export type DiscordProfile = {
   web?: boolean;
   guildName?: string;
 };
-export type SpotifyView = {
-  isPlaying: boolean;
-  title: string;
-  artist: string;
-  primaryArtist?: string;
-  primaryArtistUrl?: string;
-  album: string;
-  artwork: string;
-  progress: number;
-  duration: number;
-  url: string;
-  device: { name: string; type: string } | null;
-};
 export type GitHubView = {
   login: string;
   name: string;

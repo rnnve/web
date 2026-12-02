@@ -68,7 +68,7 @@ export function ContributionGraph({
         <CardAction>
           <Button variant="outline" size="sm" asChild>
             <a
-              href="https://github.com/rnnve"
+              href="https://github.com/tsundereyuki"
               target="_blank"
               rel="noreferrer"
             >

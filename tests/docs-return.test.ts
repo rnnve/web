@@ -20,8 +20,8 @@ test("docs return ignores docs paths and unsafe values", () => {
   rememberDocsReturn("//evil.example");
   rememberDocsReturn("https://example.com/");
   assert.equal(readDocsReturn("/"), "/");
-  rememberDocsReturn("/listen");
-  assert.equal(readDocsReturn("/"), "/listen");
+  rememberDocsReturn("/developing");
+  assert.equal(readDocsReturn("/"), "/developing");
   rememberDocsReturn("/ask?from=nav");
   assert.equal(readDocsReturn("/"), "/ask?from=nav");
 });
@@ -53,7 +53,11 @@ test("docs return prefers the saved path then a same-origin referrer", () => {
     "/birthday",
   );
   assert.equal(
-    resolveDocsReturn("https://other.test/listen", "https://rynnie.cc", "/"),
+    resolveDocsReturn(
+      "https://other.test/developing",
+      "https://rynnie.cc",
+      "/",
+    ),
     "/birthday",
   );
 });
